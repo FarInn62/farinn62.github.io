@@ -2,7 +2,7 @@
 
   <div class="wrapper">
 
-    <a class="site-title" href="{{ site.baseurl }}/">{{ site.title }}</a>
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
 
     <nav class="site-nav">
       <a href="#" class="menu-icon">
@@ -14,11 +14,11 @@
       </a>
 
       <div class="trigger">
-        {% for page in site.pages %}
-          {% if page.title %}
-          <a class="page-link" href="{{ page.url | prepend: site.baseurl }}">{{ page.title }}</a>
-          {% endif %}
-        {% endfor %}
+        <a class="page-link" href="{{ '/' | relative_url }}">Historik</a>
+        <a class="page-link" href="{{ '/omoss/' | relative_url }}">Om Oss</a>
+        <a class="page-link" href="{{ '/bilder/' | relative_url }}">Bilder</a>
+        <a class="page-link" href="{{ '/press/' | relative_url }}">Press</a>
+        <a class="page-link" href="{{ '/kontakt/' | relative_url }}">Kontakt</a>
       </div>
     </nav>
 
