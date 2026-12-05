@@ -89,22 +89,45 @@ img {
     width: 100%;
 }
 
-form button[type="submit"] {
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+a.button {
     appearance: none;
-    background-color: #272727;
-    border: 0;
-    color: #fff;
+    background-color: transparent;
+    border: 2px solid #377c2b;
+    border-radius: 300px;
+    box-sizing: border-box;
+    color: #377c2b;
     cursor: pointer;
     display: inline-block;
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Source Sans Pro", Arial, sans-serif;
     font-size: 14px;
     font-style: normal;
-    font-weight: 400;
-    letter-spacing: 0;
-    line-height: 1em;
-    padding: 1em 2.5em;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    line-height: normal;
+    padding: 13px 26px;
     text-align: center;
     text-decoration: none;
+    text-transform: uppercase;
+    transition: background-color 0.1s linear, color 0.1s linear;
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="reset"]:hover,
+input[type="submit"]:hover,
+a.button:hover {
+    background-color: #377c2b;
+    color: #fff;
+    text-decoration: none;
+}
+
+.page-content p:has(> a.button) {
+    margin: $spacing-unit 0;
+    text-align: center;
 }
 
 

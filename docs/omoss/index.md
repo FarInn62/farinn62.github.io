@@ -23,6 +23,10 @@ Farzin Raissi, Grundare
 
 VD för Raissi Resort AB Farzin Raissi tar farväl av invigaren Bosse Parnevik. Här signerar Bosse gästboken innan sin avfärd.
 
+[See Bilder Från Invigningen](/bilder-invigningen/){: .button}
+
 ## Entreprenör årets nybyggare 2007
 
 "Han har lyckats få turisterna att stanna till i Munkfors och han har lyckats samla flera serviceinrättningar under ett tak. På onsdagen fick Farzin Raissi pris som årets nybyggare i Värmland."
+
+[Läs Mer Under Press](/press/){: .button}
