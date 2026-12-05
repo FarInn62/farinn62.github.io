@@ -72,11 +72,11 @@ img {
 .page-content img {
     border-radius: 8px;
     display: block;
+    margin-bottom: $spacing-unit;
     width: 100%;
     height: auto;
 }
 
-.page-content p:has(> img),
 .page-content p:has(> img) + p {
     margin-bottom: $spacing-unit;
 }
