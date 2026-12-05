@@ -125,7 +125,11 @@ a.button:hover {
     text-decoration: none;
 }
 
-.page-content p:has(> a.button) {
+.page-content p:has(> a.button),
+.page-content p:has(> button),
+.page-content p:has(> input[type="button"]),
+.page-content p:has(> input[type="reset"]),
+.page-content p:has(> input[type="submit"]) {
     margin: $spacing-unit 0;
     text-align: center;
 }
