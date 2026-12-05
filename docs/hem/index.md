@@ -30,7 +30,7 @@ Personalen på turistinformationen gör ett fantastiskt jobb med sitt trevliga b
 
 Restaurangen tvingas stänga den 30 november 2026 tvingas vi stänga restaurangen efter anmärkningar från miljö och hälsa, i kombination med ett dåligt samarbete från Munkfors kommun. Det är en skam för Munkfors att nu stå utan en enda restaurang som lagar hemlagad mat, när alla andra tyvärr använder halvfabrikat. Nu hoppas jag som grundare av Far Inn 62 att fastighetsägarna ser till att återöppna restaurangen genom att arrendera ut den till en professionell krögare.
 
-## Sveriges vackraste och  Busstation
+## Sveriges vackraste busstation
 
 ![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)
 
