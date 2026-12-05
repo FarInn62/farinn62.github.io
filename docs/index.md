@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Historik"
+title: "Far Inn 62"
 permalink: "/"
 ---
 ![Far Inn 62 en vinterkväll](/assets/images/ui/Kv%C3%A4lls%20vinterbild%20p%C3%A5%20far%20Inn.JPG)
@@ -34,9 +34,6 @@ Restaurangen tvingas stänga den 30 november 2026 tvingas vi stänga restaurange
 
 ## Sveriges vackraste busstation
 
-[![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)](https://www.varmlandstrafik.se/)
+[Värmlandstrafik / Kollplatsen](https://www.varmlandstrafik.se/)
 
-<div class="video-container">
-<iframe src="//www.youtube.com/embed/gysrV1AsbGI?wmode=opaque&amp;enablejsapi=1" scrolling="no" frameborder="0" allowfullscreen="">
-</iframe>
-</div>
+![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)
