@@ -78,7 +78,7 @@ img {
 }
 
 .page-content p:has(> img) + p {
-    margin-bottom: $spacing-unit;
+    margin-bottom: $spacing-unit * 1.5;
 }
 
 #contact-name,
