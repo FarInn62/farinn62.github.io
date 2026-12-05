@@ -13,9 +13,9 @@ permalink: "/bilder/"
 
 [![](/assets/images/albums/Invigningen/28_inv_35.jpg)](/bilder-invigningen)
 
-**6:e juni, 2003**
+*6:e juni, 2003*
 
-**Bilder från gamla Godisstationen den 6:e juni 2003.**
+Bilder från gamla Godisstationen den 6:e juni 2003.
 
 [Visa bilderna](/bilder-invigningen)
 
