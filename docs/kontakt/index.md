@@ -7,6 +7,7 @@ permalink: "/kontakt/"
 
 till ansv. Farzin Raissi
 
+{::nomarkdown}
 <form action="https://formsubmit.co/54ab95d1d90ecddf3826748d99d32ef3" method="POST">
   <input type="hidden" name="_subject" value="Skicka Meddelande / Boka Aktivitetspaket">
   <input type="hidden" name="_next" value="https://farinn62.github.io/kontakt/tack/">
@@ -27,6 +28,7 @@ till ansv. Farzin Raissi
   </p>
   <p><button type="submit">Skicka</button></p>
 </form>
+{:/nomarkdown}
 
 ## Adress
 
