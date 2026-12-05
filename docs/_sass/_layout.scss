@@ -27,13 +27,13 @@
         display: block;
         width: auto;
         max-width: 100%;
-        max-height: 78.5px;
+        max-height: 157px;
     }
 }
 
 .site-nav {
     float: right;
-    line-height: 78.5px;
+    line-height: 157px;
 
     .menu-icon {
         display: none;
@@ -64,25 +64,19 @@
     }
 
     @include media-query($on-palm) {
-        position: relative;
-        top: auto;
-        right: auto;
-        float: none;
-        width: 100%;
-        padding-bottom: 15px;
+        position: absolute;
+        top: 9px;
+        right: 30px;
         background-color: $background-color;
-        border: 0;
-        border-bottom: 1px solid $grey-color-light;
-        border-radius: 0;
-        line-height: 0;
-        text-align: center;
+        border: 1px solid $grey-color-light;
+        border-radius: 5px;
+        text-align: right;
 
         .menu-icon {
             display: block;
-            float: none;
+            float: right;
             width: 36px;
             height: 26px;
-            margin: 0 auto;
             line-height: 0;
             padding-top: 10px;
             text-align: center;
@@ -109,7 +103,6 @@
 
         .page-link {
             display: block;
-            margin-left: 0;
             padding: 5px 10px;
         }
 
