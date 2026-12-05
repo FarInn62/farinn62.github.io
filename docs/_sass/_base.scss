@@ -80,6 +80,13 @@ img {
     margin-bottom: $spacing-unit;
 }
 
+#contact-name,
+#contact-email,
+#contact-message {
+    box-sizing: border-box;
+    width: 100%;
+}
+
 
 
 /**

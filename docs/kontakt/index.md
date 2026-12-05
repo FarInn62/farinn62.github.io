@@ -30,12 +30,11 @@ till ansv. Farzin Raissi
 </form>
 {:/nomarkdown}
 
-## Adress
+## Besöksadress
 
-Far Inn 62\
-Besöksadress\
-Tallåsvägen 12\
-684 32 Munkfors
+Far Inn 62  
+Tallåsvägen 12  
+684 32 Munkfors  
 
 ## Karta
 
