@@ -13,7 +13,8 @@ Här kan vem som helst från hela världen stanna till vid munkarnas fors och nj
 Hjärtligt välkommen till orten med: Stål, kultur, konst, skratt\
 och framtidstro!\
 Grundaren.\
- Läs mer under [Om Oss](/omoss).\
+
+Läs mer under [Om Oss](/omoss).\
 Byggnaden såldes till Munkfors kommun 2022-04-01\
 \
 **Utvecklingen efter försäljningen**\
