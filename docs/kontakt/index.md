@@ -7,7 +7,7 @@ permalink: "/kontakt/"
 
 till ansv. Farzin Raissi
 
-<form action="https://formsubmit.co/info@farinn62.com" method="POST">
+	<form action="https://formsubmit.co/54ab95d1d90ecddf3826748d99d32ef3" method="POST">
   <input type="hidden" name="_subject" value="Skicka Meddelande / Boka Aktivitetspaket">
   <input type="hidden" name="_next" value="https://farinn62.github.io/kontakt/tack/">
   <input type="hidden" name="_captcha" value="false">
