@@ -3,6 +3,8 @@ layout: default
 title: "Historik"
 permalink: "/"
 ---
+![Far Inn 62 en vinterkväll](/assets/images/ui/Kv%C3%A4lls%20vinterbild%20p%C3%A5%20far%20Inn.JPG)
+
 <h2>Välkommen till Far Inn 62 Munkfors<br>Historik:</h2>
 
 Denna byggnad uppfördes av fastighetsbolaget Raissi Resort AB som därmed ville skapa en inbjudande och vacker framsida av Munkfors, orten med många kända politiker, konstnärer och idrottare.\
