@@ -3,9 +3,18 @@
  */
 .site-header {
     min-height: 56px;
+    padding-top: 40px;
 
     // Positioning context for the mobile navigation icon
     position: relative;
+
+    @media screen and (max-width: 767px) {
+        padding-top: 20px;
+    }
+
+    @media screen and (max-width: 640px) {
+        padding-top: 30px;
+    }
 }
 
 
