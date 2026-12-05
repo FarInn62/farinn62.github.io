@@ -34,6 +34,6 @@ Restaurangen tvingas stänga den 30 november 2026 tvingas vi stänga restaurange
 
 ## Sveriges vackraste busstation
 
-[Värmlandstrafik / Kollplatsen](https://www.varmlandstrafik.se/)
-
 ![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)
+
+[Värmlandstrafik / Kollplatsen](https://www.varmlandstrafik.se/)
