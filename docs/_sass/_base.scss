@@ -75,6 +75,11 @@ img {
     height: auto;
 }
 
+.page-content p:has(> img),
+.page-content p:has(> img) + p {
+    margin-bottom: $spacing-unit;
+}
+
 
 
 /**
