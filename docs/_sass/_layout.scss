@@ -51,14 +51,14 @@
 
     @media (prefers-color-scheme: dark) {
         .page-link {
-            color: #8ab4f8;
+            color: #4183c4;
 
             &:visited {
-                color: #c58af9;
+                color: #4183c4;
             }
 
             &:hover {
-                color: #fff;
+                color: #1ab7ea;
             }
         }
     }
@@ -111,6 +111,10 @@
             display: block;
             margin-left: 0;
             padding: 5px 10px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            background-color: #000000;
         }
     }
 }

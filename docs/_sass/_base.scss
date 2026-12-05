@@ -25,25 +25,25 @@ body {
 
 @media (prefers-color-scheme: dark) {
     body {
-        color: #e6e6e6;
-        background-color: #1c1c1c;
+        color: #ffffff;
+        background-color: #000000;
     }
 
     a {
-        color: #8ab4f8 !important;
+        color: #4183c4 !important;
 
         &:visited {
-            color: #c58af9 !important;
+            color: #4183c4 !important;
         }
 
         &:hover {
-            color: #fff !important;
+            color: #1ab7ea !important;
         }
     }
 
     blockquote {
-        color: #b0b0b0;
-        border-left-color: #555;
+        color: #ffffff;
+        border-left-color: #4183c4;
     }
 }
 
