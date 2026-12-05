@@ -30,14 +30,14 @@ body {
     }
 
     a {
-        color: #8ab4f8;
+        color: #8ab4f8 !important;
 
         &:visited {
-            color: #c58af9;
+            color: #c58af9 !important;
         }
 
         &:hover {
-            color: #fff;
+            color: #fff !important;
         }
     }
 

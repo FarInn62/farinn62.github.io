@@ -39,13 +39,27 @@
         display: none;
     }
 
-    .page-link {
-        color: $text-color;
-        line-height: $base-line-height;
+        .page-link {
+            color: $text-color;
+            line-height: $base-line-height;
 
         // Gaps between nav items, but not on the first one
         &:not(:first-child) {
             margin-left: 20px;
+        }
+    }
+
+    @media (prefers-color-scheme: dark) {
+        .page-link {
+            color: #8ab4f8;
+
+            &:visited {
+                color: #c58af9;
+            }
+
+            &:hover {
+                color: #fff;
+            }
         }
     }
 
