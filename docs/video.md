@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Happy Munkfors"
-permalink: "/happy-munkfors/"
+permalink: "/video/"
 ---
 
 # Happy Munkfors
