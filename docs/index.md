@@ -34,7 +34,7 @@ Restaurangen tvingas stänga den 30 november 2026 tvingas vi stänga restaurange
 
 ## Sveriges vackraste busstation
 
-![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)
+[![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)](https://www.varmlandstrafik.se/)
 
 <div class="video-container">
 <iframe src="//www.youtube.com/embed/gysrV1AsbGI?wmode=opaque&amp;enablejsapi=1" scrolling="no" frameborder="0" allowfullscreen="">
