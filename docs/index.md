@@ -37,4 +37,4 @@ Restaurangen tvingas stänga den 30 november 2026 tvingas vi stänga restaurange
 
 ![varmlandstrafik1.jpg](/assets/images/shared/varmlandstrafik1.jpg)
 
-[Värmlandstrafik / Kollplatsen](https://www.varmlandstrafik.se/)
+[Värmlandstrafik / Kollplatsen](https://www.varmlandstrafik.se/){: .button}
