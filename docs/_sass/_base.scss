@@ -29,7 +29,7 @@ body {
         background-color: #000000;
     }
 
-    a {
+    a:not(.button) {
         color: #377c2b !important;
 
         &:visited {
