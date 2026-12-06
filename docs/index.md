@@ -1,6 +1,5 @@
 ---
 layout: default
-title: "Far Inn 62"
 permalink: "/"
 ---
 ![Far Inn 62 en vinterkväll](/assets/images/ui/Kv%C3%A4lls%20vinterbild%20p%C3%A5%20far%20Inn.JPG)
