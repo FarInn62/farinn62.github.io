@@ -3,7 +3,7 @@ layout: default
 title: "Bilder - Mäster Fälling"
 permalink: "/bilder-master-falling/"
 ---
-# Bilder — Mäster Fälling
+# Mäster Fälling
 
 Bilder från fd. restaurangen.
 
