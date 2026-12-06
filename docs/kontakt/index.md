@@ -10,7 +10,7 @@ till ansv. Farzin Raissi
 {::nomarkdown}
 <form action="https://formsubmit.co/54ab95d1d90ecddf3826748d99d32ef3" method="POST">
   <input type="hidden" name="_subject" value="Meddelande från Farinn62.com">
-  <input type="hidden" name="_next" value="https://farinn62.github.io/kontakt/tack/">
+  <input type="hidden" name="_next" value="https://farinn62.com/kontakt/tack/">
   <input type="hidden" name="_captcha" value="false">
   <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
 
