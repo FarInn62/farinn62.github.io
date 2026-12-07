@@ -3,7 +3,7 @@ layout: default
 title: "Press — \"Kungen\" på besök"
 permalink: "/press/04/kungen-pa-besok/"
 ---
-# **"Kungen" på besök**
+# "Kungen" på besök
 
 VF 040607  
 *Munkfors nya resecentrum invigdes av Bosse Parnevik*

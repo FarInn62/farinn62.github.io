@@ -3,7 +3,7 @@ layout: default
 title: "Press — Farzin tror på riksväg 62"
 permalink: "/press/04/farzin-tror-pa-riksvag-62/"
 ---
-# **Farzin tror på riksväg 62**
+# Farzin tror på riksväg 62
 
 VF 040511  
 Satsade på nytt resecentrum för att få fler att stanna i Munkfors

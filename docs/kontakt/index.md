@@ -3,7 +3,7 @@ layout: default
 title: "Kontakt"
 permalink: "/kontakt/"
 ---
-## Skicka Meddelande
+# Skicka Meddelande
 
 till ansv. Farzin Raissi
 

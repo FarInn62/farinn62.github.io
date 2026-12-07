@@ -4,7 +4,7 @@ title: "Tack"
 permalink: "/kontakt/tack/"
 ---
 
-## Tack
+# Tack
 
 Vi har tagit emot erat meddelande.
 

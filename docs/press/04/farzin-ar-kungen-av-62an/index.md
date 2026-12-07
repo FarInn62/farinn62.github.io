@@ -3,7 +3,7 @@ layout: default
 title: "Press — Farzin är kungen av 62:an"
 permalink: "/press/04/farzin-ar-kungen-av-62an/"
 ---
-# **Farzin är kungen av 62:an**
+# Farzin är kungen av 62:an
 
 Servicehandlaren Nr 2, 2005
 

@@ -3,7 +3,7 @@ layout: default
 title: "Press — Gamla ”GDG” rivs"
 permalink: "/press/03/gamla-gdg-rivs/"
 ---
-# **Gamla ”GDG” rivs för att ge plats åt ett nytt och modernt ”resecentrum”**
+# Gamla ”GDG” rivs för att ge plats åt ett nytt och modernt ”resecentrum”
 
 Munkordet 031120
 

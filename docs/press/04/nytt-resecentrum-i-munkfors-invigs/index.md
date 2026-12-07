@@ -3,7 +3,7 @@ layout: default
 title: "Press — Nytt resecentrum  i Munkfors invigs"
 permalink: "/press/04/nytt-resecentrum-i-munkfors-invigs/"
 ---
-# **Nytt resecentrum i Munkfors invigs**
+# Nytt resecentrum i Munkfors invigs
 
 Pressmeddelande från Värmlandstrafik Munkfors, 3 juni 2004
 
