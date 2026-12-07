@@ -7,14 +7,14 @@ permalink: "/omoss/"
 
 ![](/assets/images/pages/omoss/01_image-asset.jpeg)
 
-Denna byggnad uppfördes av fastighetsbolaget Raissi Resort AB som därmed ville skapa en inbjudande och vacker framsida Munkfors; orten med många kända politiker, konstnärer och idrottare.\
-\
-Byggnaden invigdes av "Kungen" munkforspojken Bosse Parnevik, den 6 juni 2004.\
-\
-Här kan vem som helst från hela världen stanna till vid munkarnas fors och njuta av byggdens gästvänlighet och service.\
-\
-Hjärtligt välkommna till orten med stål, kultur, konst, skratt och framtidstro!\
-\
+Denna byggnad uppfördes av fastighetsbolaget Raissi Resort AB som därmed ville skapa en inbjudande och vacker framsida Munkfors; orten med många kända politiker, konstnärer och idrottare.  
+
+Byggnaden invigdes av "Kungen" munkforspojken Bosse Parnevik, den 6 juni 2004.  
+
+Här kan vem som helst från hela världen stanna till vid munkarnas fors och njuta av byggdens gästvänlighet och service.  
+
+Hjärtligt välkommna till orten med stål, kultur, konst, skratt och framtidstro!  
+
 Farzin Raissi, Grundare
 
 ## Invigningen

@@ -5,8 +5,8 @@ permalink: "/bilder-invigningen/"
 ---
 # Invigningen
 
-Far Inn 62 blev invigt den 6:e juni 2004 under nationaldagsfirandet i Munkfors. Det blev en lyckad invigning med vackert väder och mycket folk.\
-\
+Far Inn 62 blev invigt den 6:e juni 2004 under nationaldagsfirandet i Munkfors. Det blev en lyckad invigning med vackert väder och mycket folk.  
+
 Vi vill tacka alla som var där, alla som hjälpte till och självklart Bosse Parnevik som ställde upp med en strålande imitation av hans majestät konungen.
 
 ![Mycket folk har samlats.](/assets/images/albums/Invigningen/01_inv_04.jpg)
