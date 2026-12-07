@@ -5,8 +5,6 @@ permalink: "/gallery-restaurant/"
 ---
 ![](/assets/images/albums/Master-Falling/01_rest_01.jpg)
 
-![rest-01.jpg](/assets/images/albums/Master-Falling/02_rest-01.jpg)
-
 ![rest-02.jpg](/assets/images/albums/Master-Falling/03_rest-02.jpg)
 
 ![rest-03.jpg](/assets/images/albums/Master-Falling/04_rest-03.jpg)
