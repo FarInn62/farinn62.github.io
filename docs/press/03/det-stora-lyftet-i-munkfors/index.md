@@ -5,7 +5,7 @@ permalink: "/press/03/det-stora-lyftet-i-munkfors/"
 ---
 # Alla väntar på det stora lyftet i Munkfors
 
-SVEN-ERIK KARLSSON, NWT 031126
+SVEN-ERIK KARLSSON, NWT 031126
 
 **Att det nya resecentret ska bli klart. Så att Munkfors fula framsida äntligen blir vacker.**
 

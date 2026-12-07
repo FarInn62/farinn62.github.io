@@ -5,7 +5,6 @@ permalink: "/bilder-bygget/"
 ---
 # Bygget
 
- 
 
 ## Innan Rivningen
 

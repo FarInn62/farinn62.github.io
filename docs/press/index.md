@@ -2,6 +2,7 @@
 layout: default
 title: "Press"
 permalink: "/press/"
+body_class: press-index
 ---
 # Press
 

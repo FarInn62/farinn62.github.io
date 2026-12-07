@@ -201,6 +201,23 @@ h3 {
     text-transform: uppercase;
 }
 
+// Press index: years are h2 labels, article links are h3 but keep the h2 scale
+.press-index {
+    h2 {
+        font-size: 14px;
+        letter-spacing: 0.2em;
+        line-height: 1.5em;
+        text-transform: uppercase;
+    }
+
+    h3 {
+        font-size: 36px;
+        letter-spacing: 0.02em;
+        line-height: 1.3em;
+        text-transform: none;
+    }
+}
+
 h4 {
     font-size: 1em;
     font-weight: 700;

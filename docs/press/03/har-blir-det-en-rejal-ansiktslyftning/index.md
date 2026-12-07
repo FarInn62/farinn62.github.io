@@ -5,7 +5,7 @@ permalink: "/press/03/har-blir-det-en-rejal-ansiktslyftning/"
 ---
 # Här blir det en rejäl ansiktslyftning
 
-SVEN-ERIK KARLSSON, NWT 030420
+SVEN-ERIK KARLSSON, NWT 030420
 
 En rejäl ansiktslyftning av centrum är nämligen påbörjad. För drygt en månad sedan revs "varbölden" busstationen och redan nu är bygget av ett nytt modernt resecentrum igång. Och inom en nära framtid påbörjas byggandet av rondeller vid 62:an och korsningen vid Tallbacksvägen. Det betyder att Munkfors får ett nytt ansikte. Ett snyggare. "Detta har jag kämpat för i fem år", säger Farzin Raissi, näringsidkare. Raissi har de senaste tio åren hyrt lokaler i gamla busstationen och däri drivit Grill och Godisstationen. Det mesta i omgivningarna har varit nedgånget och trist. Men nu ska det bli andra bullar. Efter mycket besvär med banker, tjänstemän och myndigheter har Raissi tagit saken i egna händer. Han bygger ett resecentrum som blir 700 kvadratmeter stort, i två våningar.  
 

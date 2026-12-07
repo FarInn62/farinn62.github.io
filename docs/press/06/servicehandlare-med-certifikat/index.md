@@ -12,7 +12,7 @@ Servicehandlaren Nr 6, 060901
 ![](/assets/images/press/2006/servicehandlare-med-certifikat/01_image-asset.jpeg)
 
 Att man vet vad som gäller och följer lagar och förordningar kan vara bra att visa för kunderna. Dessutom kan man testa sina kunskaper och fylla i eventuella luckor. Utgångspunkten är den branschpolicy som förbundet tog fram i höstas i syfte att visa kunder och medarbetare att man inte accepterar oseriösa affärsrörelser.  
-Som medlem har man nu tillgång till en kostnadsfri utbildning i sju kapitel på nätet. När man genomfört densamma får man ett certifikat och en dekal att sätta upp i rörelsen. En av de första som genomförde utbildningen var **Farzin Raissi** som driver en stor anläggning med servicebutik och restaurang i Munkfors, Far Inn 62. Han berättar att han fick kännedom om certifieringen genom förbundet och tidningen och att det för honom var självklart att gå igenom den.  
+Som medlem har man nu tillgång till en kostnadsfri utbildning i sju kapitel på nätet. När man genomfört densamma får man ett certifikat och en dekal att sätta upp i rörelsen. En av de första som genomförde utbildningen var **Farzin Raissi** som driver en stor anläggning med servicebutik och restaurang i Munkfors, Far Inn 62. Han berättar att han fick kännedom om certifieringen genom förbundet och tidningen och att det för honom var självklart att gå igenom den.  
 
 \- Det är viktigt att man har lugnt omkring när man gör detta. Själv passade jag på en natt när jag kände mig pigg, säger Farzin som tyckte det var roligt att svara på frågorna.  
 
@@ -22,7 +22,7 @@ Som medlem har man nu tillgång till en kostnadsfri utbildning i sju kapitel på
 
 \- Vi håller på att bilda ett företagarcentrum tillsammans med Forshaga och där har det diskuterats att man ska göra något liknande.  
 
-**Annika Dahlström** driver en spel- och tobaksbutik i Lidköping. Hon är också en av sommarens certifierade.  
+**Annika Dahlström** driver en spel- och tobaksbutik i Lidköping. Hon är också en av sommarens certifierade.  
 
 \- Jag gjorde det direkt när jag hade läst om det i tidningen och rent tekniskt så var det enkelt. En del frågor var lite kluriga, men det gick bra att läsa sig till svaren. För mig som inte alls har livsmedel så är ju avsnittet om egenkontroll mm svårt att kunna. Men det kändes bra att få lära sig lite om detta också.  
 
