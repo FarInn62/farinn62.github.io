@@ -13,7 +13,7 @@ Invigningen av Munkfors nya resecentrum, Far Inn 62, på nationaldagen, blev en 
 Tusentals Munkforsbor och andra samlades till en folkfest av sällan skådat slag.\
 För kungens säkerhetsagenter blev det en lång, varm och hektisk eftermiddag.**
 
-![19192\_\_ZVH638.jpg](/assets/images/press/2004/kungen-pa-besok/01_19192__ZVH638.jpg)
+![19192\_\_ZVH638.jpg](/assets/images/press/2004/kungen-pa-besok/01_19192__ZVH638.jpg){: .press-image}
 
 FOTO: THONY LILJEMARK\
 *Möttes som en kung. Uppståndelsen var stor när hans majestät konungen, gestaltad av Bosse Parnevik, invigde Far inn 62, Munkfors nya resecentrum, på nationaldagen. "Kungen" fick blommor av Malin Nilsson och varma välkomsthälsningar av bland andra Farzin Raissi (till höger), mannen bakom jättesatsningen.*

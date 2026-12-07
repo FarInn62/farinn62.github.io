@@ -7,7 +7,7 @@ permalink: "/press/07/arets-nybyggarpris-till-farzin-raissi-munkfors/"
 
 Almi 070912
 
-![](/assets/images/press/2007/arets-nybyggarpris-till-farzin-raissi-munkfors/01_image-asset.gif)
+![](/assets/images/press/2007/arets-nybyggarpris-till-farzin-raissi-munkfors/01_image-asset.gif){: .press-image}
 
 Farzin Raissi skrev lite värmländsk historia genom att bli den absolut förste mottagaren av utmärkelsen Årets Nybyggare. Han har skapat en välbesökt anläggning Far Inn 62 alldeles intill 62:an som gör att folk stannar till och inte bara kör förbi Munkfors. I byggnaden har han bl a samlat turistbyrå, Värmlandstrafik, busstation och post. Dessutom driver han en servicebutik och restaurang i samma byggnad. Att han lyckats sammanlänka så många organisationer och intressenter är en bedrift bara det, som landshövding Eva Eriksson nämnde i sitt tal. 
 

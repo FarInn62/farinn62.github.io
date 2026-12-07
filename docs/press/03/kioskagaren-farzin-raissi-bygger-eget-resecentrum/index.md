@@ -10,7 +10,7 @@ VF 030411
 **Det ska bli Munkfors framsida, inte baksida. Kioskägaren Farzin Raissi vill bygga ett resecentrum för drygt 8 miljoner vid infarten till Munkfors vid 62:an.**\
 **Nu känns det jättebra, säger Raissi som snart har projektet i hamn.**
 
-![](/assets/images/press/2003/kioskagaren-farzin-raissi-bygger-eget-resecentrum/01_image-asset.jpeg)
+![](/assets/images/press/2003/kioskagaren-farzin-raissi-bygger-eget-resecentrum/01_image-asset.jpeg){: .press-image}
 
 FOTO: MARIA IVANSSON\
 *Fulast i Värmland. Så beskriver Farzin Raissi byggnaden där han driver sin kiosk i Munkfors. Helst vill han att allt rivs så fort som möjligt så han får möjlighet att bygga ett resecentrum istället med restaurang, taxi och turistbyrå med mera.*

@@ -12,7 +12,7 @@ Satsade på nytt resecentrum för att få fler att stanna i Munkfors
 **Men initiativtagaren och ägaren Farzin Raissis har redan givit klartecken för husets verksamheter att flytta in.**\
 **Det går att göra något i Munkfors. Det gäller bara att hitta rätt och jag hittade riksväg 62, säger han.**
 
-![](/assets/images/press/2004/farzin-tror-pa-riksvag-62/01_image-asset.jpeg)
+![](/assets/images/press/2004/farzin-tror-pa-riksvag-62/01_image-asset.jpeg){: .press-image}
 
 FOTO: KASPER NORLING\
 *SNART ÖPPNAR Farzin Raissis sitt nya resecenter längs riksväg 62 i Munkfors. Farzin tycker att riksvägen är betydligt viktigare än Klarälven för den lilla bruksorten.*

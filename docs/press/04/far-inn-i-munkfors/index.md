@@ -7,7 +7,7 @@ permalink: "/press/04/far-inn-i-munkfors/"
 
 turistivärmland.se - Reportage - Affärsområden, Maj 2004
 
-![](/assets/images/press/2004/far-inn-i-munkfors/01_image-asset.jpeg)
+![](/assets/images/press/2004/far-inn-i-munkfors/01_image-asset.jpeg){: .press-image}
 
 *Sveriges fulaste busstation har förvandlats till Sveriges finaste. Det som tidigare var en grå trist väntplats är numera en mötesplats med café, restaurang, inglasad vinterträdgård, sällskapsrum, turistbyrå med mera. \
 – Folk som kör förbi på 62:an kommer inte att missa detta. Vi vill få hit nya människor till Munkfors, säger Farzin Raissi som är upphovsmannen till Far Inn 62.*

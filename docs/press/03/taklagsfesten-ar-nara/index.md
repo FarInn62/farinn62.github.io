@@ -8,7 +8,7 @@ permalink: "/press/03/taklagsfesten-ar-nara/"
 VF 031201\
 Resenärerna ska "tvingas" stanna till vid Stop 62
 
-![](/assets/images/press/2003/taklagsfesten-ar-nara/01_image-asset.jpeg)
+![](/assets/images/press/2003/taklagsfesten-ar-nara/01_image-asset.jpeg){: .press-image}
 
 FOTO: THONY LILJEMARK\
 *Jättebygge. I april ska Farzin Raissis byggnadsprojekt vid infarten till Munkfors centrum stå klart. I fastigheten kommer ett brett urval av service och tjänster för besökare och boende i bygden att inrymmas.*

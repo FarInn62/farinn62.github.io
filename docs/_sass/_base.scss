@@ -77,6 +77,12 @@ img {
     height: auto;
 }
 
+.page-content img.press-image {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
 // Description paragraphs that follow an image: tighter above, roomier below
 .page-content p.caption {
     margin-top: -$spacing-unit / 2;
