@@ -19,9 +19,11 @@ Grundaren.
 - Läs mer under [Om oss](/omoss).  
 
 **Utvecklingen efter försäljningen**  
+
 Efter försäljningen påbörjades en omfattande ombyggnation där samtliga lokaler på bottenvåningen revs för att ge plats åt ett nytt utvecklingscenter (Far Inns Utvecklingscenter). Initialt lät detta som en positiv satsning, men hittills har projektet inte lett till några konkreta resultat – utan enbart medfört höga kostnader.
 
 **Stängd väntsal och försämrad tillgänglighet**  
+
 En av de mest kännbara konsekvenserna är att den trevliga väntsalen har stängts. Detta har tvingat bussresenärer att stå utomhus och vänta, även när temperaturen sjunkit ner mot minus 20 grader.  
 Dessutom har tillgängligheten försämrats avsevärt:  
 Handikapptoaletten som tidigare användes av restauranggästerna har rivits och flyttats utomhus.  
