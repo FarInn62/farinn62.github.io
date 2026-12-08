@@ -6,6 +6,8 @@ permalink: "/"
 
 # Välkommen till Far Inn 62 Munkfors
 
+**Historik**
+
 Denna byggnad uppfördes av fastighetsbolaget Raissi Resort AB som därmed ville skapa en inbjudande och vacker framsida av Munkfors, orten med många kända politiker, konstnärer och idrottare.  
 Byggnaden invigdes med pompa och ståt av ”Kungen”, Munkforspojken Bosse Parnevik den 6 juni 2004.  
 Här kan vem som helst från hela världen stanna till vid munkarnas fors och njuta av bygdens gästvänlighet & service.  
@@ -13,8 +15,8 @@ Hjärtligt välkommen till orten med: Stål, kultur, konst, skratt
 och framtidstro!  
 Grundaren.
 
-Läs mer under [Om Oss](/omoss).  
-Byggnaden såldes till Munkfors kommun 2022-04-01  
+- Byggnaden såldes till Munkfors kommun 2022-04-01  
+- Läs mer under [Om oss](/omoss).  
 
 **Utvecklingen efter försäljningen**  
 Efter försäljningen påbörjades en omfattande ombyggnation där samtliga lokaler på bottenvåningen revs för att ge plats åt ett nytt utvecklingscenter (Far Inns Utvecklingscenter). Initialt lät detta som en positiv satsning, men hittills har projektet inte lett till några konkreta resultat – utan enbart medfört höga kostnader.
