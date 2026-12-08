@@ -30,7 +30,9 @@ Detta innebär att den service och tillgänglighet som verksamhetens grundare en
 
 Personalen på turistinformationen gör ett fantastiskt jobb med sitt trevliga bemötande, men själva organisationen brister. Eftersom verksamheten har få öppettider, sker bakom låsta dörrar och personalen ofta sitter i möten, blir tillgängligheten tyvärr alldeles för låg. Idag besökte jag turistbyrån för att önska den nya ledningen lycka till, med en stark förhoppning om att vi snart får se en välbehövlig förändring till det bättre.
 
-Restaurangen tvingas stänga den 30 november 2026 tvingas vi stänga restaurangen efter anmärkningar från miljö och hälsa, i kombination med ett dåligt samarbete från Munkfors kommun. Det är en skam för Munkfors att nu stå utan en enda restaurang som lagar hemlagad mat, när alla andra tyvärr använder halvfabrikat. Nu hoppas jag som grundare av Far Inn 62 att fastighetsägarna ser till att återöppna restaurangen genom att arrendera ut den till en professionell krögare.
+**Restaurangen**
+
+Den 30 november 2026 tvingas vi stänga restaurangen efter anmärkningar från miljö och hälsa, i kombination med ett dåligt samarbete från Munkfors kommun. Det är en skam för Munkfors att nu stå utan en enda restaurang som lagar hemlagad mat, när alla andra tyvärr använder halvfabrikat. Nu hoppas jag som grundare av Far Inn 62 att fastighetsägarna ser till att återöppna restaurangen genom att arrendera ut den till en professionell krögare.
 
 ## Sveriges vackraste busstation
 
