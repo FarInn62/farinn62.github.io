@@ -10,12 +10,13 @@
     <div class="page-content">
       <div class="wrapper">
         {% if page.url contains '/press/' and page.url != '/press/' %}
-          {% assign back_url = '/press/' %}{% assign back_label = 'press' %}
+          {% assign back_url = '/press/' %}
         {% elsif page.url contains '/bilder-' %}
-          {% assign back_url = '/bilder/' %}{% assign back_label = 'bilder' %}
+          {% assign back_url = '/bilder/' %}
         {% endif %}
         {% if back_url %}
-          <p class="back-link"><a href="{{ back_url }}">&larr; Tillbaka till {{ back_label }}</a></p>
+          {% assign back_page = site.pages | where: "url", back_url | first %}
+          <p class="back-link"><a href="{{ back_url }}">&larr; Tillbaka till {{ back_page.title }}</a></p>
         {% endif %}
         {{ content }}
       </div>
