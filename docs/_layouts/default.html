@@ -19,6 +19,9 @@
           <p class="back-link"><a href="{{ back_url }}">&larr; Tillbaka till {{ back_page.title }}</a></p>
         {% endif %}
         {{ content }}
+        {% if back_url %}
+          <p class="back-link"><a href="{{ back_url }}">&larr; Tillbaka till {{ back_page.title }}</a></p>
+        {% endif %}
       </div>
     </div>
 
