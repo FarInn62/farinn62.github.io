@@ -28,7 +28,9 @@ Sagt och gjort. 10,5 miljoner kostade projektet som tog fyra år att genomföra.
 **Öppen lösning**  
 På www.farinn62.com finns mängder av bilder från invigningen. Där kan man också se ”före- och efter” och medan Farzin berättar vidare om sitt livs projekt så visar han runt i byggnaden där själva hjärtat är en samlingsplats mellan turistbyrån, busscentralen och hans egen rörelse. Här finns bord, stolar och en stor inbyggd plasmaskärm för TV-sändningar.
 
-\- Jag har förberett för att få ATG Live. Kruxet är att jag inte är ombud vare sig för ATG eller Svenska Spel idag. Men jag är övertygad om att jag skulle kunna erbjuda en sådan miljö och service att spelomsättningen skulle öka totalt sett i trakten. Post i butik och Svenska Spels lotter är helt nytt för Farzin som också har lite mera livsmedel här än i den gamla kiosken. Han har också tagit in en del bilserviceprodukter i sortimentet. Videouthyrningen är omfattande och han planerar att börja med DVD och CD-skivor. Avslutningsvis kommer vi till restaurangen som har dagens rätt, à la carte och cateringverksamhet. Till sommaren ska en särskild snabbmatsavdelning med lucka ut mot parkeringen stå klar. Lagret ska också byggas ut. Här står det inte stilla direkt… 
+- Jag har förberett för att få ATG Live. Kruxet är att jag inte är ombud vare sig för ATG eller Svenska Spel idag. Men jag är övertygad om att jag skulle kunna erbjuda en sådan miljö och service att spelomsättningen skulle öka totalt sett i trakten. 
+
+Post i butik och Svenska Spels lotter är helt nytt för Farzin som också har lite mera livsmedel här än i den gamla kiosken. Han har också tagit in en del bilserviceprodukter i sortimentet. Videouthyrningen är omfattande och han planerar att börja med DVD och CD-skivor. Avslutningsvis kommer vi till restaurangen som har dagens rätt, à la carte och cateringverksamhet. Till sommaren ska en särskild snabbmatsavdelning med lucka ut mot parkeringen stå klar. Lagret ska också byggas ut. Här står det inte stilla direkt… 
 
 ![](/assets/images/press/2005/farzin-ar-kungen-av-62an/04_image-asset.jpeg){: .press-image}
 
