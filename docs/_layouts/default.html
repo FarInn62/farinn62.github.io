@@ -10,6 +10,14 @@
     <div class="page-content">
       <div class="wrapper">
         {{ content }}
+        {% if page.url contains '/press/' and page.url != '/press/' %}
+          {% assign back_url = '/press/' %}{% assign back_label = 'press' %}
+        {% elsif page.url contains '/bilder-' %}
+          {% assign back_url = '/bilder/' %}{% assign back_label = 'bilder' %}
+        {% endif %}
+        {% if back_url %}
+          <p class="back-link"><a href="{{ back_url }}">&larr; Tillbaka till {{ back_label }}</a></p>
+        {% endif %}
       </div>
     </div>
 
